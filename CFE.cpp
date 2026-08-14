@@ -1,10 +1,8 @@
 /******************************************************************************
 
-Welcome to GDB Online.
-GDB online is an online compiler and debugger tool for C, C++, Python, PHP, Ruby, 
-C#, VB, Perl, Swift, Prolog, Javascript, Pascal, HTML, CSS, JS
-Code, Compile, Run and Debug online from anywhere in world.
-
+Calculadora de pagos de CFE bimestral
+Ingrese la cantidad individual por domicilio y el programa
+nos regresa una cantidad total a pagar
 *******************************************************************************/
 //Pagos CFE
 #include <iostream>
@@ -14,9 +12,9 @@ int main()
 {
     float a, b, c, d;
     
-    cout<<"Digite la cantidad de Alondra 51: "; cin>>a;
-    cout<<"Digite la cantidad de Alondra 18: "; cin>>b;
-    cout<<"Digite la cantidad de Cenzontle 21: "; cin>>c;
+    cout<<"Digite la cantidad de Domicilio1: "; cin>>a;
+    cout<<"Digite la cantidad de Domicilio2: "; cin>>b;
+    cout<<"Digite la cantidad de Domicilio3: "; cin>>c;
     
     d=a+b+c;
     
