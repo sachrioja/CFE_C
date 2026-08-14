@@ -19,6 +19,6 @@ int main()
     d=a+b+c;
     
     cout<<"La cantidad total es de: "<<d<<endl;
-
+    getch();
     return 0;
 }
