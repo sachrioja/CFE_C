@@ -1,5 +1,4 @@
 /******************************************************************************
-
 Calculadora de pagos de CFE bimestral
 Ingrese la cantidad individual por domicilio y el programa
 nos regresa una cantidad total a pagar
